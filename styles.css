@@ -87,7 +87,9 @@ h2 { font-size: clamp(2.7rem,5vw,4.7rem); margin: .8rem 0 1.5rem; }
 .site-footer { padding: 2.5rem 7vw; display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 1rem; align-items: center; border-top: 1px solid var(--line); }
 .site-footer p, .back-top { margin: 0; font-size: .65rem; letter-spacing: .15em; color: var(--muted); }
 .back-top { text-align: right; }
-.site-footer small { grid-column: 1 / -1; color: #9a817b; font-size: .7rem; margin-top: 1rem; }
+.site-footer small { grid-column: 1 / -1; color: #9a817b; font-size: .7rem; margin-top: 1rem; display: flex; justify-content: space-between; flex-wrap: wrap; gap: .5rem; }
+.site-footer .credit a { color: var(--gold); border-bottom: 1px solid rgba(230,199,156,.35); }
+.site-footer .credit a:hover { color: var(--gold-light); }
 @media (max-width: 850px) {
   .site-header { padding: 0 5vw; }
   .menu-toggle { display: block; }
